@@ -1,0 +1,33 @@
+
+
+.card-header{
+    padding: 1rem;
+    background-color: rgb(85, 150, 249);
+    font-weight: 400;
+    font-style: normal;
+}
+
+.card-header strong{
+    display: block;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+}
+
+.card{ 
+       flex:1; 
+       height:100%; 
+
+}
+
+.spinner{
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.8);
+}
